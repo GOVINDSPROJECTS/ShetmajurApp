@@ -1,0 +1,70 @@
+{
+    "common": {
+        "home": "होम",
+        "labourers": "मजूर",
+        "groups": "समूह",
+        "settings": "सेटिंग्स",
+        "back": "पीछे",
+        "save": "सेव्ह करें",
+        "cancel": "रद्द करें",
+        "delete": "हटाएं",
+        "edit": "बदलें",
+        "add": "जोड़ें",
+        "amount": "रकम",
+        "date": "तारीख",
+        "pending": "शेष",
+        "paid": "जमा",
+        "total": "कुल",
+        "kg": "किलो",
+        "rate": "दर",
+        "confirm": "पुष्टि करें",
+        "export": "निर्यात करें",
+        "csv": "CSV (Excel)",
+        "pdf": "PDF दस्तावेज़"
+    },
+    "home": {
+        "title": "मजूर विवरण",
+        "add_labourer": "मजूर जोड़ें",
+        "search_placeholder": "मजूर खोजें..."
+    },
+    "labour": {
+        "name": "नाम",
+        "days_worked": "कुल दिन",
+        "total_cotton": "कुल कपास",
+        "total_earnings": "कुल कमाई",
+        "amount_paid": "भुगतान की गई रकम",
+        "amount_pending": "शेष रकम",
+        "history": "काम का विवरण",
+        "delete_entry": "विवरण हटाएं",
+        "delete_confirm": "क्या आप वाकई इस काम की प्रविष्टि को हटाना चाहते हैं? इससे कुल कमाई और शेष राशि अपडेट हो जाएगी।"
+    },
+    "groups": {
+        "title": "कपास तुड़ाई समूह",
+        "create_group": "समूह बनाएं",
+        "running": "सक्रिय",
+        "source_outside": "बाहरी मज़दूर",
+        "source_local": "स्थानीय मज़दूर",
+        "add_today_work": "आज का काम जोड़ें",
+        "export": "रिपोर्ट निकालें",
+        "delete_group": "समूह हटाएं",
+        "delete_group_confirm": "क्या आप वाकई इस समूह और उसके सभी काम के रिकॉर्ड को हटाना चाहते हैं? इसे पूर्ववत नहीं किया जा सकता।"
+    },
+    "auth": {
+        "loginTitle": "स्वागत है",
+        "loginSubtitle": "जारी रखने के लिए अपना मोबाइल नंबर दर्ज करें",
+        "mobilePlaceholder": "मोबाइल नंबर",
+        "sendOtp": "OTP भेजें",
+        "otpTitle": "OTP सत्यापन",
+        "otpSubtitle": "आपके {{mobile}} नंबर पर ६-अंकों का कोड भेजा गया है",
+        "verify": "सत्यापन और लॉगिन",
+        "error": "त्रुटि",
+        "invalidMobile": "कृपया १०-अंकों का मोबाइल नंबर दर्ज करें",
+        "invalidOtp": "कृपया ६-अंकों का OTP दर्ज करें",
+        "requestFailed": "OTP भेजने में विफल। कृपया पुन: प्रयास करें।",
+        "verifyFailed": "अमान्य OTP। कृपया पुन: प्रयास करें।"
+    },
+    "payments": {
+        "title": "भुगतान विवरण",
+        "empty": "अभी तक कोई भुगतान दर्ज नहीं किया गया है।"
+    }
+}

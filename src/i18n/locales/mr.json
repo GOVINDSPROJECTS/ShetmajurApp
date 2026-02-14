@@ -1,0 +1,70 @@
+{
+    "common": {
+        "home": "होम",
+        "labourers": "मजूर",
+        "groups": "गट",
+        "settings": "सेटिंग्ज",
+        "back": "मागे",
+        "save": "सेव्ह करा",
+        "cancel": "रद्द करा",
+        "delete": "हटवा",
+        "edit": "बदला",
+        "add": "जोडा",
+        "amount": "रक्कम",
+        "date": "दिनांक",
+        "pending": "बाकी",
+        "paid": "जमा",
+        "total": "एकूण",
+        "kg": "किलो",
+        "rate": "दर",
+        "confirm": "खात्री करा",
+        "export": "निर्यात करा",
+        "csv": "CSV (Excel)",
+        "pdf": "PDF दस्तऐवज"
+    },
+    "home": {
+        "title": "मजूर ओव्हरव्ह्यू",
+        "add_labourer": "मजूर जोडा",
+        "search_placeholder": "मजूर शोधा..."
+    },
+    "labour": {
+        "name": "नाव",
+        "days_worked": "काम केलेले दिवस",
+        "total_cotton": "एकूण कापूस",
+        "total_earnings": "एकूण कमाई",
+        "amount_paid": "दिलेली रक्कम",
+        "amount_pending": "बाकी रक्कम",
+        "history": "कामाचा तपशील",
+        "delete_entry": "नोंद हटवा",
+        "delete_confirm": "तुम्हाला खात्री आहे की तुम्ही ही कामाची नोंद हटवू इच्छिता? यामुळे एकूण कमाई आणि थकीत रक्कम अपडेट होईल."
+    },
+    "groups": {
+        "title": "कापूस वेचणी गट",
+        "create_group": "गट तयार करा",
+        "running": "चालू",
+        "source_outside": "बाहेरचे मजूर",
+        "source_local": "स्थानिक मजूर",
+        "add_today_work": "आजचे काम जोडा",
+        "export": "रिपोर्ट काढा",
+        "delete_group": "समूह हटवा",
+        "delete_group_confirm": "तुम्हाला खात्री आहे की तुम्ही हा समूह आणि त्याच्या सर्व कामाच्या नोंदी हटवू इच्छिता? हे पुसून टाकता येणार नाही."
+    },
+    "auth": {
+        "loginTitle": "स्वागत आहे",
+        "loginSubtitle": "सुरू ठेवण्यासाठी तुमचा मोबाईल नंबर टाका",
+        "mobilePlaceholder": "मोबाईल नंबर",
+        "sendOtp": "OTP पाठवा",
+        "otpTitle": "OTP पडताळणी",
+        "otpSubtitle": "तुमच्या {{mobile}} या नंबरवर ६-अंकी कोड पाठवला आहे",
+        "verify": "पडताळणी आणि लॉगिन",
+        "error": "त्रुटी",
+        "invalidMobile": "कृपया १०-अंकी मोबाईल नंबर टाका",
+        "invalidOtp": "कृपया ६-अंकी OTP टाका",
+        "requestFailed": "OTP पाठवण्यात अडचण आली. पुन्हा प्रयत्न करा.",
+        "verifyFailed": "चुकीचा OTP. पुन्हा प्रयत्न करा."
+    },
+    "payments": {
+        "title": "पेमेंट तपशील",
+        "empty": "अद्याप कोणतीही पेमेंट नोंदवलेली नाहीत."
+    }
+}
